@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { HashRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { Header } from './components/layout/Header';
 import { HomePage } from './pages/HomePage';
 import { VocabularyPage } from './pages/VocabularyPage';
@@ -20,7 +20,7 @@ export function App() {
   }, [darkMode]);
 
   return (
-    <BrowserRouter>
+    <HashRouter>
       <div className="flex min-h-screen flex-col bg-[#FFFDF5] transition-colors duration-300 dark:bg-slate-950">
         <Header
           muted={muted}
@@ -39,7 +39,7 @@ export function App() {
           <span>{SITE_CONFIG.footerAr}</span>
         </footer>
       </div>
-    </BrowserRouter>
+    </HashRouter>
   );
 }
 
